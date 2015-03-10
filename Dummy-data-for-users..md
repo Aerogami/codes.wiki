@@ -1,3 +1,4 @@
+``
 users = [
   { name: "Mohamad El-Husseini", email: "mo@aerogami.com.br", password: "12121212", admin: true },
   { name: "Marcos Korody", email: "ko@aerogami.com.br", password: "12121212", admin: true },
@@ -17,3 +18,4 @@ users = [
   { name: "Clarence Wiggum", email: "clarence@wiggum.com", password: "12121212" },
 ]
 users.each { |user| User.create(user) }
+``
