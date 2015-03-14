@@ -1,7 +1,4 @@
     users = [
-      { name: "Mohamad El-Husseini", email: "mo@aerogami.com.br", password: "12121212", admin: true },
-      { name: "Marcos Korody", email: "ko@aerogami.com.br", password: "12121212", admin: true },
-      { name: "Homer Simpson", email: "homer@simpson.com", password: "12121212", admin: true },
       { name: "Marg Simpson", email: "marg@simpson.com", password: "12121212", admin: true },
       { name: "Lisa Simpson", email: "lisa@simpson.com", password: "12121212" },
       { name: "Bart Simpson", email: "bart@simpson.com", password: "12121212" },
